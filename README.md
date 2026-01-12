@@ -1,6 +1,6 @@
-# VSB Engineering College Faculty Feedback System
+# College Faculty Feedback System
 
-A comprehensive web-based faculty feedback management system designed for VSB Engineering College. This system allows students to provide feedback on faculty performance, while administrators and HODs can manage mappings, view reports, and analyze feedback data.
+A comprehensive web-based faculty feedback management system designed for  Colleges. This system allows students to provide feedback on faculty performance, while administrators and HODs can manage mappings, view reports, and analyze feedback data.
 
 ## 🎯 Features
 
@@ -517,35 +517,3 @@ We welcome contributions! Please follow these steps:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👥 Credits
-
-**Created and Maintained by GenrecAI**
-- Website: [Genrec.AI](https://revolvo-ai.netlify.app)
-
-## 📧 Support
-
-For issues, questions, or suggestions:
-- Open an issue on GitHub
-- Contact: [Your support email]
-
-## 🔄 Version History
-
-### v2.0.0 (Latest)
-- Migrated from CSV to SQLite database
-- Added Excel upload functionality
-- Implemented bulk operations
-- Enhanced security features
-- Improved UI/UX
-
-### v1.0.0
-- Initial release with CSV storage
-- Basic feedback collection
-- Admin and HOD portals
-
----
-
-**VSB Engineering College** | Faculty Feedback System
